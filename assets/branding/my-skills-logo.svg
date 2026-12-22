@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1248 1248" role="img" aria-labelledby="title">
+  <title id="title">my-skills</title>
+  <rect width="1248" height="1248" fill="#064B80"/>
+  <g fill="none" stroke="#FFFFFF" stroke-width="54" stroke-linejoin="round">
+    <path d="M703 333H467Q401 333 401 399V594Q401 658 467 658H639"/>
+    <path d="M611 419H784Q848 419 848 483V672Q848 736 784 736H569"/>
+  </g>
+  <g fill="#FFFFFF">
+    <path d="M582 457L484 516V535L582 594V562L520 525L582 489Z"/>
+    <path d="M667 484L765 544V563L667 623V590L729 553L667 516Z"/>
+  </g>
+  <text x="624" y="948" fill="#FFFFFF" font-family="Arial, Helvetica, sans-serif" font-size="190" font-weight="300" text-anchor="middle" textLength="890" lengthAdjust="spacingAndGlyphs">my-skills</text>
+</svg>
