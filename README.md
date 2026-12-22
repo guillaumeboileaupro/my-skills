@@ -1,5 +1,9 @@
 # Agent Skills
 
+<p align="center">
+  <img src="assets/branding/my-skills-logo.svg" alt="my-skills logo" width="180" />
+</p>
+
 Central repository for personal skills shared by Codex and Claude.
 
 ## Structure
